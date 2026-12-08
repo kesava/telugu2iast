@@ -1,0 +1,10 @@
+{
+  "name": "telugu2iast",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Live Telugu to IAST and IAST to Telugu transliteration.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 4001"
+  }
+}
